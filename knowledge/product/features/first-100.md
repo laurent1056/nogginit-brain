@@ -21,7 +21,7 @@ NogginIT launched on 2026-11-27 with no customers. The plan's next step is for t
 Full list in [hypotheses/first-100.md](../../../hypotheses/first-100.md). In short: whether people get a useful give-back inside the 14-day trial; whether setup help is needed; the $300 AI cap if many trials start in one month; founding prices barely covering AI.
 
 ## Dependencies
-- Owner steps still open: 6 (Anthropic production key with the $300 cap), 7 (Nango production), 9 (Google Cloud), 11 (Resend limits), 14 (Calendar verification). ([coordinator notes](../../../source/adhoc/2026-11-28-nogginit-coordinator-notes.md))
+- Owner steps still open: 6 (Anthropic production key with the $300 cap), 7 (Nango production), 9 (Google Cloud), 11 (Resend limits), 14 (Calendar verification, with the Google logo). ([coordinator notes](../../../source/adhoc/2026-11-28-nogginit-coordinator-notes.md))
 - The [go-live check](./go-live-check.md) finishing.
 
 ## Timeline
