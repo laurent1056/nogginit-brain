@@ -9,7 +9,7 @@
 - **Job-to-be-done:** keep the product's strategy, hypotheses, decisions and stakeholders in one place that Claude reads before it answers and updates after. **Decision** — SPEC §1 pitch. [source/adhoc/2026-11-28-nogginit-spec.md](../../source/adhoc/2026-11-28-nogginit-spec.md)
 - **Behaviors:** TODO — none observed yet.
 - **Pain points:** TODO — none sourced yet. **Interpretation:** the terminal and git words are the barrier; the owner said "I don't want to show people diff files… more consumer language and style." [source/adhoc/2026-11-28-nogginit-project-claude-md.md](../../source/adhoc/2026-11-28-nogginit-project-claude-md.md)
-- **Current alternatives:** **Interpretation** — ChatGPT or Claude Projects, Notion, meeting-note tools; see [landscape](../market/landscape.md). (chat, no artifact)
+- **Current alternatives:** **Interpretation** — ChatGPT or Claude Projects, Notion, meeting-note tools; see [landscape](../market/landscape.md). [source/adhoc/2026-11-28-positioning-ideas.md](../../source/adhoc/2026-11-28-positioning-ideas.md)
 - **Last revised:** 2026-11-28
 
 ## Later audience (after the first 100 users)
