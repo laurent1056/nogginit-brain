@@ -1,0 +1,42 @@
+# Tools
+
+> The stack. What lives where. Used during retrieval to know where evidence comes from.
+
+Sources: [source/adhoc/2026-11-28-nogginit-project-claude-md.md](../../source/adhoc/2026-11-28-nogginit-project-claude-md.md), [build plan](../../source/adhoc/2026-11-28-nogginit-build-plan.md) §10, [GOAL](../../source/adhoc/2026-11-28-nogginit-goal.md) §8, [coordinator notes](../../source/adhoc/2026-11-28-nogginit-coordinator-notes.md).
+
+## Analytics
+<!-- Tool, what's in it, how to access. -->
+None, by decision: no analytics, uptime or error service. See [2026-11-27 no visitor analytics](../../decisions/2026-11-27-no-visitor-analytics.md). The weekly numbers come from the production database (sign-ups, brains, `runs.cost_usd`), Vercel's logs and Stripe.
+
+## CRM / customer data
+<!--  -->
+- **Supabase:** Auth (Google and email link), Postgres, Storage. Every workspace's brain lives here.
+- **Stripe:** subscriptions, trials, promotion codes (FOUNDING), top-ups. Live account since launch.
+
+## Ticketing / project management
+<!--  -->
+The NogginIT repo's `docs/BUILD-PLAN.md` Sessions table: one row per build, review or bug, with Done-when boxes. Handoff notes in `docs/work/`.
+
+## Communication
+<!-- Slack, email, async docs. Where conversations actually happen. -->
+- The coordinator chat. The owner answers there as cards with options and a recommendation. [source/adhoc/2026-11-28-nogginit-coordinator-notes.md](../../source/adhoc/2026-11-28-nogginit-coordinator-notes.md)
+- **Resend:** product email (Friday digest, forward-to-add). `hello@getnogginit.com` forwards to the owner's inbox.
+- The contact form on the site lands in the same inbox.
+
+## Documentation
+<!-- Notion, Confluence, Drive, etc. Where pre-PM-Brain knowledge lives. -->
+The NogginIT repo (GitHub): `docs/SPEC.md`, `docs/BUILD-PLAN.md`, `docs/GOAL.md`, `CLAUDE.md`, `docs/work/`. Copies as of 2026-11-28 are in `source/adhoc/`.
+
+## Other services the product runs on
+- **Vercel:** hosting, deploys from GitHub, logs, cron.
+- **Anthropic:** the app's model calls (Haiku).
+- **Nango:** connectors (Notion, Jira, Slack, Google Calendar).
+- **Google Cloud:** OAuth sign-in and Calendar read scope; Search Console.
+- **Namecheap:** the getnogginit.com domain and DNS.
+
+## Research
+<!-- Where interview transcripts, survey results, and user research land. -->
+TODO — no interviews or research yet.
+
+## TODO
+PM-fillable. Where interview notes and user research will live.

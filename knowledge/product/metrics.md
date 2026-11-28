@@ -1,0 +1,36 @@
+# Product Metrics
+
+## North-star
+<!-- Mirror from strategy.md -->
+Brains active this week (a save in the last 7 days). See [strategy](../strategy.md#north-star-metric). Current: TODO, no weekly report yet.
+
+## AARRR
+
+### Acquisition
+- Current: 4 sign-ins as of 2026-11-27 (launch day). Inference: all four are the owner and go-live test accounts. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
+- Definition: sign-ups per week (S48).
+- Source: production database (`auth.users`); no visitor analytics by decision. [decision](../../decisions/2026-11-27-no-visitor-analytics.md)
+
+### Activation
+- Current: 4 brains, 0 AI tools connected, 0 tool connections, 0 files added, as of 2026-11-27. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
+- Definition: TODO. S48 reports trials and brains active this week; what counts as an activated brain isn't decided. See [strategy Tensions (e)](../strategy.md#tensions).
+- Source: production database.
+
+### Retention
+- Current: TODO (no weekly report yet).
+- Definition: brains active this week, a save in the last 7 days (S48). [source/adhoc/2026-11-28-nogginit-build-plan.md](../../source/adhoc/2026-11-28-nogginit-build-plan.md)
+- Source: production database, read weekly into the NogginIT repo's `docs/work/S48.md`.
+
+### Revenue
+- Current: 1 Solo trial using FOUNDING, ending 2026-12-11; 0 paying, as of 2026-11-27. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
+- Definition: trials, paying and cancelled per week; AI cost (`runs.cost_usd`) against revenue (S48). Prices: Solo $19, Team $79, 14-day trial with a card. [source/adhoc/2026-11-28-nogginit-spec.md](../../source/adhoc/2026-11-28-nogginit-spec.md)
+- Source: Stripe live for money; `runs.cost_usd` for AI cost.
+
+### Referral
+- Current: TODO. Nothing tracks referral yet.
+- Definition: TODO. Claude's growth draft proposes one promotion code per channel ("needs your OK"); not accepted. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
+- Source: TODO.
+
+## Recent movements
+<!-- Brief notes when a metric shifts materially. Links to relevant decisions or hypotheses. -->
+- 2026-11-27 — launched; launch-day counts above are the baseline. [decision](../../decisions/2026-11-26-launch-shape.md)
