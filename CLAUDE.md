@@ -275,6 +275,8 @@ PM-configured at init time. Defaults shown below if the PM did not override duri
 <!-- From Batch E Q1. Options: "act and tell" (default for reversible actions; agent proceeds and reports) | "propose and wait" (agent drafts, PM approves before any write). -->
 Act and tell. Owner, 2026-11-23: "I want you to keep moving." Ask first only for anything that goes outward (publish, send, post, push), real spend over $10, or anything that can't be undone. Source: [source/adhoc/2026-11-28-nogginit-project-claude-md.md](source/adhoc/2026-11-28-nogginit-project-claude-md.md).
 
+**Exception — pushing this brain.** Once brain changes are committed, push `main` to this brain's own GitHub repo without asking, so the local copy and GitHub stay the same. Never force-push. If GitHub has commits the local copy doesn't, stop and tell the owner. Owner, 2026-11-28: "brain and local should stay in synch." (chat, no artifact)
+
 ### Maintenance cadence
 <!-- From Batch E Q2. Options: weekly /review | on-demand only | both. -->
 Weekly /review plus on-demand.
