@@ -23,16 +23,17 @@
 
 ## Communication style
 <!-- Async vs sync, terse vs detailed, data-first vs narrative-first -->
-Async, in the coordinator chat. Answers as cards with options and a recommended choice first. [source/adhoc/2026-11-28-nogginit-coordinator-notes.md](../source/adhoc/2026-11-28-nogginit-coordinator-notes.md)
+Async, in the coordinator chat. Answers as cards with options and a recommended choice first. On 2026-12-01 they took the recommended option in 4 of 6 single-choice questions; one card came back with answers that conflicted, and one short follow-up card settled it. [ingestion/adhoc/2026-12-01-coordinator-chat.md](../ingestion/adhoc/2026-12-01-coordinator-chat.md) [source/adhoc/2026-11-28-nogginit-coordinator-notes.md](../source/adhoc/2026-11-28-nogginit-coordinator-notes.md)
 
 ## Open asks
 <!-- Things I owe them, things they owe me -->
 - Owed by Laurent: which to start first from the growth draft, outreach to the first 100 or a referral program. (chat, no artifact)
+- Owed by Laurent: switch on Stripe's trial-ending, failed-payment and expiring-card emails (live), move Resend to Pro, then post the launch kit. [ingestion/adhoc/2026-12-01-coordinator-chat.md](../ingestion/adhoc/2026-12-01-coordinator-chat.md)
 - Owed by Laurent: owner steps 6, 7, 9, 11 and 14 and the go-live click-through. See [go-live-check](../knowledge/product/features/go-live-check.md).
 
 ## Touchpoint log
 <!-- Paths are relative to THIS file's location (stakeholders/<slug>.md). -->
-—
+- 2026-12-01 — coordinator chat: approved six sign-up and trial emails in their name, skill pages, launch posts and a Product Hunt kit; no weekly report; all of it live. [ingestion/adhoc/2026-12-01-coordinator-chat.md](../ingestion/adhoc/2026-12-01-coordinator-chat.md)
 
 ## Last touched
-—
+2026-12-01

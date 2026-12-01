@@ -6,7 +6,7 @@
 
 | Slug | Name | Role | Influence | Friction | Last touched |
 | --- | --- | --- | --- | --- | --- |
-| [laurent-courtines](./laurent-courtines.md) | Laurent Courtines | Owner and founder | high | TODO | — |
+| [laurent-courtines](./laurent-courtines.md) | Laurent Courtines | Owner and founder | high | TODO | 2026-12-01 |
 
 ## High-influence + high-friction
 <!-- The 2-3 stakeholders that warrant the most preparation time per touchpoint. From interview Batch B Q2. -->

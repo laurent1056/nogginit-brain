@@ -14,7 +14,7 @@ Every Done-when box is ticked and works on the preview deploy, the VP shipped ea
 
 ## Post-launch measurement window
 <!-- How long to wait before evaluating, which metrics to read, when to consider the experiment concluded. -->
-Weekly, in the First-100 note, until 100 sign-ups or the owner closes it. See [rituals](../knowledge/org/rituals.md) and [metrics](../knowledge/product/metrics.md). A window per feature: TODO.
+When the owner asks for numbers; the weekly First-100 note was dropped on 2026-12-01 ([decision](../decisions/2026-12-01-no-weekly-report.md)). See [rituals](../knowledge/org/rituals.md) and [metrics](../knowledge/product/metrics.md). A window per feature: TODO.
 
 ## TODO
 PM-fillable. How long to watch a feature after it ships before calling it.

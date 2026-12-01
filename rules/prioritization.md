@@ -16,7 +16,7 @@ These rules guide what the system surfaces. They do not block work. The PM decid
 <!-- TODO. Add house rules unique to this PM. Common patterns: "no estimate without a test plan," "every prioritization decision lists what's NOT being done." -->
 - **When goals conflict, in this order:** (1) data safety and workspace isolation, (2) the Done-when works on the preview, (3) lean code, (4) speed. GOAL §2. [source/adhoc/2026-11-28-nogginit-goal.md](../source/adhoc/2026-11-28-nogginit-goal.md)
 - **Fixes yes, features ask** (owner, 2026-11-26). Since launch a bug fix that passed review ships on its own; anything new customers would notice waits for the owner's pick. GOAL §4. [source/adhoc/2026-11-28-nogginit-goal.md](../source/adhoc/2026-11-28-nogginit-goal.md)
-- **Feature requests go on the weekly note's ideas line.** Nothing is built unless the owner picks it. Build plan §10.5. [source/adhoc/2026-11-28-nogginit-build-plan.md](../source/adhoc/2026-11-28-nogginit-build-plan.md)
+- **Feature requests go to the owner as ideas** (the weekly note that held them was dropped on 2026-12-01). Nothing is built unless the owner picks it. Build plan §10.5. [source/adhoc/2026-11-28-nogginit-build-plan.md](../source/adhoc/2026-11-28-nogginit-build-plan.md)
 - **Build what the Done-when needs.** No options or hooks for later phases; anything a slice didn't name goes to the coordinator, who prefers dropping it. [source/adhoc/2026-11-28-nogginit-project-claude-md.md](../source/adhoc/2026-11-28-nogginit-project-claude-md.md)
 
 ## TODO

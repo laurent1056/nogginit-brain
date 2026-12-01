@@ -2,12 +2,13 @@
 
 ## North-star
 <!-- Mirror from strategy.md -->
-Brains active this week (a save in the last 7 days). See [strategy](../strategy.md#north-star-metric). Current: TODO, no weekly report yet.
+Brains active this week (a save in the last 7 days). See [strategy](../strategy.md#north-star-metric). Current: 1 brain with any save at all, as of 2026-12-01. [source/adhoc/2026-12-01-coordinator-chat.md](../../source/adhoc/2026-12-01-coordinator-chat.md)
 
 ## AARRR
 
 ### Acquisition
-- Current: 4 sign-ins as of 2026-11-27 (launch day). Inference: all four are the owner and go-live test accounts. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
+- Current: 4 sign-ins as of 2026-12-01, none created after 2026-11-28; the link hasn't been shared yet. [source/adhoc/2026-12-01-coordinator-chat.md](../../source/adhoc/2026-12-01-coordinator-chat.md)
+- Launch day: 4 sign-ins as of 2026-11-27. Inference: all four are the owner and go-live test accounts. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
 - Definition: sign-ups per week (S48).
 - Source: production database (`auth.users`); no visitor analytics by decision. [decision](../../decisions/2026-11-27-no-visitor-analytics.md)
 
@@ -19,7 +20,7 @@ Brains active this week (a save in the last 7 days). See [strategy](../strategy.
 ### Retention
 - Current: TODO (no weekly report yet).
 - Definition: brains active this week, a save in the last 7 days (S48). [source/adhoc/2026-11-28-nogginit-build-plan.md](../../source/adhoc/2026-11-28-nogginit-build-plan.md)
-- Source: production database, read weekly into the NogginIT repo's `docs/work/S48.md`.
+- Source: production database, read when the owner asks (the weekly note was dropped on 2026-12-01, [decision](../../decisions/2026-12-01-no-weekly-report.md)).
 
 ### Revenue
 - Current: 1 Solo trial using FOUNDING, ending 2026-12-11; 0 paying, as of 2026-11-27. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
@@ -33,4 +34,5 @@ Brains active this week (a save in the last 7 days). See [strategy](../strategy.
 
 ## Recent movements
 <!-- Brief notes when a metric shifts materially. Links to relevant decisions or hypotheses. -->
+- 2026-12-01 — no new sign-ups in the four days after launch; AI cost $0.02 in total. Sign-up and trial emails and 67 skill pages went live. [source/adhoc/2026-12-01-coordinator-chat.md](../../source/adhoc/2026-12-01-coordinator-chat.md)
 - 2026-11-27 — launched; launch-day counts above are the baseline. [decision](../../decisions/2026-11-26-launch-shape.md)

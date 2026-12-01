@@ -20,7 +20,7 @@ The NogginIT repo's `docs/BUILD-PLAN.md` Sessions table: one row per build, revi
 ## Communication
 <!-- Slack, email, async docs. Where conversations actually happen. -->
 - The coordinator chat. The owner answers there as cards with options and a recommendation. [source/adhoc/2026-11-28-nogginit-coordinator-notes.md](../../source/adhoc/2026-11-28-nogginit-coordinator-notes.md)
-- **Resend:** product email (Friday digest, forward-to-add). `hello@getnogginit.com` forwards to the owner's inbox.
+- **Resend:** product email (Friday digest, forward-to-add, and since 2026-12-01 six sign-up and trial emails from "Laurent at NogginIT", sent by the app's cron; see [decision](../../decisions/2026-12-01-onboarding-emails.md)). Stripe sends the billing emails (trial ending, failed payment, expiring card) once switched on in its dashboard. `hello@getnogginit.com` forwards to the owner's inbox.
 - The contact form on the site lands in the same inbox.
 
 ## Documentation
@@ -33,6 +33,13 @@ The NogginIT repo (GitHub): `docs/SPEC.md`, `docs/BUILD-PLAN.md`, `docs/GOAL.md`
 - **Nango:** connectors (Notion, Jira, Slack, Google Calendar).
 - **Google Cloud:** OAuth sign-in and Calendar read scope; Search Console.
 - **Namecheap:** the getnogginit.com domain and DNS.
+
+## Cloud coding sessions
+What a Claude cloud session on the NogginIT repo can and can't reach, learned 2026-12-01. (chat, no artifact)
+- No Docker, so no local Supabase and no `pnpm test`. CI runs the tests on every push, starting a local database there.
+- To test SQL against real tables without leaving data behind: run it on the test project inside a `do $$ … $$` block that ends with `raise exception` carrying the result. Everything rolls back.
+- `curl` can't reach getnogginit.com or `*.vercel.app` previews. Vercel's `web_fetch_vercel_url` can (GET only), so a POST can't be checked from the container.
+- Vercel Cron runs only on production, so a preview never sends the scheduled emails. Show new emails by running the real code with a stand-in database and capturing what it would send.
 
 ## Research
 <!-- Where interview transcripts, survey results, and user research land. -->

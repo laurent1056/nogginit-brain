@@ -18,4 +18,4 @@ None yet.
 <!-- Themes that no longer hold or have been superseded. Keep them — they prevent re-running wrong assumptions. Note WHY retired and link the superseding evidence. -->
 
 ## TODO
-PM-fillable. Ingest the first 100 users' feedback (contact-form mail, the weekly S48 note's feedback line) and any conversations.
+PM-fillable. Ingest the first 100 users' feedback (contact-form mail, replies to the sign-up and trial emails, which reach the owner through hello@) and any conversations.

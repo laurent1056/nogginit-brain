@@ -4,9 +4,11 @@
 - Feature: [../knowledge/product/features/first-100.md](../knowledge/product/features/first-100.md)
 - Status: active
 - Created: 2026-11-28
-- Last updated: 2026-11-28
+- Last updated: 2026-12-01
 
-> Every hypothesis below comes from Claude's growth draft of 2026-11-28. The owner has not accepted the draft. Treat these as proposals to test, not as agreed bets.
+> H-V1, H-U1, H-U2, H-B1, H-B2, H-O1 and H-O2 come from Claude's growth draft of 2026-11-28, which the owner has not accepted: treat them as proposals to test. H-V2, H-U3 and H-O3 (2026-12-01) belong to work the owner picked and is now live.
+>
+> The weekly First-100 note was dropped on 2026-12-01 ([decision](../decisions/2026-12-01-no-weekly-report.md)). Tests below that read "the weekly note" get their numbers when the owner asks.
 
 ## Value risk
 
@@ -20,6 +22,20 @@
 - **Open questions / caveats:** Meeting prep only fires if Calendar is connected and the person is already in the brain. No trial has ended yet.
 - **Test:** After 20 trials end, compare what payers did in week 1 with what leavers did.
 - **Decision trigger:** If payers clearly had a give-back in week 1 and leavers didn't, keep that as the activation definition and fix the biggest week-1 drop-off.
+- **Status:** active
+- **Resolution:**
+
+### H-V2 — Founder-signed emails get replies that say why people stall
+- **Origin:** proactive (coordinator, 2026-12-01), with the six sign-up and trial emails
+- **Confidence:** low
+- **Evidence for:**
+  - Every email is plain text from "Laurent at NogginIT" and asks for a reply that reaches the owner  [ingestion/adhoc/2026-12-01-phase-11-plan.md](../ingestion/adhoc/2026-12-01-phase-11-plan.md)
+  - Plain, personal notes from a founder draw more replies than branded campaign mail  (industry-knowledge)
+- **Evidence against:**
+  - _(none yet)_
+- **Open questions / caveats:** Replies land in the owner's inbox through hello@; nothing counts them.
+- **Test:** Replies to these emails per 20 people who got one, counted from the owner's inbox.
+- **Decision trigger:** At least 2 replies per 20 people: keep asking a question in each email. None after 40 people: shorten the emails and drop the ask.
 - **Status:** active
 - **Resolution:**
 
@@ -48,6 +64,20 @@
 - **Open questions / caveats:** The 100-user stop is fine for the first 100. Only the warning screen is the risk.
 - **Test:** Share of trials with Calendar connected, from the weekly note.
 - **Decision trigger:** If few trials connect Calendar, finish owner step 14 sooner.
+- **Status:** active
+- **Resolution:**
+
+### H-U3 — Asking for a card loses people between sign-in and trial, and a next-day nudge with FOUNDING wins some back
+- **Origin:** proactive (coordinator, 2026-12-01), with the "finish sign-up" email
+- **Confidence:** low
+- **Evidence for:**
+  - The trial asks for a card at Checkout before the brain is built  [source/adhoc/2026-11-28-nogginit-spec.md](../source/adhoc/2026-11-28-nogginit-spec.md)
+  - Asking for a card up front cuts trial starts compared with no card  (industry-knowledge)
+- **Evidence against:**
+  - _(none yet)_
+- **Open questions / caveats:** No one has signed up since launch, so the drop between sign-in and trial is unmeasured. The nudge goes 1–3 days after sign-in, only to confirmed addresses.
+- **Test:** Of people sent the `finish` email (`email_sends`), how many start a trial within 3 days after it (`billing`).
+- **Decision trigger:** Fewer than 1 in 10 after 20 nudges: try a different offer or ask the owner about a no-card trial. More than half of sign-ins never start a trial: raise the card question with the owner.
 - **Status:** active
 - **Resolution:**
 
@@ -95,6 +125,19 @@ _(none yet)_
 - **Open questions / caveats:** No referral ask has been sent. The owner hasn't chosen between outreach and referral.
 - **Test:** Ask active founding members after their second Friday review; count codes used per week and how referred trials activate.
 - **Decision trigger:** If almost no one refers, drop referral and rely on the owner's own outreach.
+- **Status:** active
+- **Resolution:**
+
+### H-O3 — The skill pages bring sign-ups from search within three months
+- **Origin:** proactive (coordinator, 2026-12-01), with the 67 skill pages
+- **Confidence:** low
+- **Evidence for:**
+  - 67 public skill pages went live on 2026-12-01, each with its own title and description and listed in the sitemap  [ingestion/adhoc/2026-12-01-phase-11-plan.md](../ingestion/adhoc/2026-12-01-phase-11-plan.md)
+- **Evidence against:**
+  - _(none yet)_
+- **Open questions / caveats:** There are no visitor counts, so the only measure is Search Console's clicks and impressions. Whether the sitemap was submitted there is unrecorded.
+- **Test:** Search Console clicks to `/skills/*` at one and three months.
+- **Decision trigger:** Under 50 clicks at three months: stop adding search pages. Over 500: write more pages like the ones that get clicks.
 - **Status:** active
 - **Resolution:**
 
