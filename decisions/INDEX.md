@@ -4,6 +4,7 @@
 
 ## Pending
 <!-- Decisions opened but not yet resolved. Auto-maintained from files with status: pending. Decision debt — older than 14 days, high blocker impact, or approaching deadline → surface in maintenance. -->
+- 2026-12-04 — [Run marketing as an AI machine with Filey as an openly-AI mascot](./2026-12-04-marketing-machine.md) (blocks every post and ad; calendar starts 2026-12-07)
 
 ## Recently decided
 <!-- Last 30 days. Each links to the file. -->

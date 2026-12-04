@@ -1,0 +1,49 @@
+# Decision: Run NogginIT's marketing as an AI "machine" with Filey as an openly-AI mascot
+
+## Status
+pending
+
+## Date
+2026-12-04
+
+## Context
+The owner asked for an audacious, fully AI-run marketing plan across platforms, with as little of their own time as possible. Claude drafted it as a living doc: https://claude.ai/artifact/Hz5ssKvz6VwgS9AtdNKnYX. Nothing has been spent or posted.
+
+## Options considered
+1. The machine as drafted: six Claude agents, Filey's own labelled accounts on 8 platforms, about 70 pieces a week, a $600 ad test month, free tools and referral loops (recommended in the doc).
+2. Organic only: the same agents and accounts, no ad spend.
+3. Bot accounts and AI "customers" posing as real people (asked for, not offered: banned by the FTC rule and platform rules).
+
+## Decision
+<!-- Empty until the owner answers the doc's decisions table. -->
+
+## Why
+<!-- Empty for pending. -->
+
+## Evidence
+- Owner asked for AI to "build and run everything", cross-platform, with "bot accounts, auto created videos" and minimal involvement  (chat, no artifact)
+- AI distribution channels in 2026 include MCP servers, programmatic SEO, free tools and answer-engine optimisation  [ingestion/market/2026-12-04-ai-distribution-research.md](../ingestion/market/2026-12-04-ai-distribution-research.md)
+- AI-written fake reviews and testimonials are banned at up to about $52,000 per violation; X suspends unlabelled automated accounts  [source/market/2026-12-04-ai-distribution-research.md](../source/market/2026-12-04-ai-distribution-research.md)
+- Acquisition-cost ceilings of about $31 founding Solo, $40 Solo, $144 Team  [source/adhoc/2026-11-28-growth-strategy-draft.md](../source/adhoc/2026-11-28-growth-strategy-draft.md)
+
+## Explicitly NOT doing
+- Fake customer accounts, AI testimonials presented as real people, or follower and engagement services  [source/market/2026-12-04-ai-distribution-research.md](../source/market/2026-12-04-ai-distribution-research.md)
+- Automated replies to strangers found by keyword search on X, or drive-by posts in communities  (chat, no artifact)
+
+## What would reverse this
+After the 30-day test, no channel brings a trial for under $40, or a platform removes Filey's posts or accounts. Then stop paid and keep only the channels with trials.
+
+## Remaining ambiguities
+- Attribution: the decided "no visitor analytics" (2026-11-27) leaves no way to tie a trial to an ad; the plan proposes a sign-up source tag only.
+- Prices in the research were seen in search results, not on the vendors' pages.
+
+## For pending decisions only
+- **Blocker impact:** every part of the plan that posts or spends waits on it.
+- **Deadline:** the plan's calendar starts 2026-12-07.
+- **Owner:** Laurent Courtines.
+- **Missing evidence:** the owner's answers to the doc's decisions table (budget, posting without per-post approval, sign-up source tag, first free tool, LinkedIn voice, Product Hunt date).
+
+## Linked
+- Hypotheses: [../hypotheses/first-100.md](../hypotheses/first-100.md)
+- Strategy: [../knowledge/strategy.md](../knowledge/strategy.md)
+- Stakeholders informed: [../stakeholders/laurent-courtines.md](../stakeholders/laurent-courtines.md)
