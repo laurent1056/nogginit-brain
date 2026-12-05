@@ -18,7 +18,7 @@
 ## Contradictions (preserved, not resolved)
 - **The plan vs. "no visitor analytics" (2026-11-27).** The paid rules can't run without knowing which ad brought which trial; the plan proposes a sign-up source tag only. That decision's own reversal condition is "before a paid test or a Product Hunt launch". [decisions/2026-11-27-no-visitor-analytics.md](../../decisions/2026-11-27-no-visitor-analytics.md)
 - **Shareable outputs and a referral loop, proposed again.** Claude's growth draft proposed both on 2026-11-28 (strategy Tension (d)). This is the same author repeating the idea, not a second independent signal. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
-- **Inside the plan:** "The bet" says the owner approves "one budget card a week"; "What you do" and the diagram say a month.
+- **Inside the plan:** "The bet" says the owner approves "one budget card a week"; "What you do" and the diagram say a month. Fixed in the doc on 2026-12-05 (rev 15: "a month"); the source copy keeps rev 14.
 
 ## Routed to
 - [decisions/2026-12-04-marketing-machine.md](../../decisions/2026-12-04-marketing-machine.md) (pending; plan linked as evidence)
