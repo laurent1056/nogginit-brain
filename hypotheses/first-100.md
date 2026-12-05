@@ -4,9 +4,9 @@
 - Feature: [../knowledge/product/features/first-100.md](../knowledge/product/features/first-100.md)
 - Status: active
 - Created: 2026-11-28
-- Last updated: 2026-12-01
+- Last updated: 2026-12-05
 
-> H-V1, H-U1, H-U2, H-B1, H-B2, H-O1 and H-O2 come from Claude's growth draft of 2026-11-28, which the owner has not accepted: treat them as proposals to test. H-V2, H-U3 and H-O3 (2026-12-01) belong to work the owner picked and is now live.
+> H-V1, H-U1, H-U2, H-B1, H-B2, H-O1 and H-O2 come from Claude's growth draft of 2026-11-28, which the owner has not accepted: treat them as proposals to test. H-V2, H-U3 and H-O3 (2026-12-01) belong to work the owner picked and is now live. H-O4 and H-B3 (2026-12-05) come from the marketing machine plan, which the owner is reviewing: proposals, not agreed bets.
 >
 > The weekly First-100 note was dropped on 2026-12-01 ([decision](../decisions/2026-12-01-no-weekly-report.md)). Tests below that read "the weekly note" get their numbers when the owner asks.
 
@@ -113,6 +113,20 @@ _(none yet)_
 - **Status:** active
 - **Resolution:**
 
+### H-B3 — AI-made ad creatives, cut and scaled by fixed rules, find a channel under $40 a trial within a $600 test month
+- **Origin:** proposal (marketing machine plan, 2026-12-04), pending the owner's review
+- **Confidence:** low
+- **Evidence for:**
+  - The plan's rules: $15 to prove a creative, cut under 1% click-through, double the budget every 3 days under $40 a trial, a weekly cut of the bottom 80%  [ingestion/adhoc/2026-12-05-marketing-machine-plan.md](../ingestion/adhoc/2026-12-05-marketing-machine-plan.md)
+  - AI avatar ads cost about $1 to $12 each against $300 to $500 for a human creator's video  [ingestion/market/2026-12-04-ai-distribution-research.md](../ingestion/market/2026-12-04-ai-distribution-research.md)
+- **Evidence against:**
+  - _(none yet)_
+- **Open questions / caveats:** The $40 ceiling is the growth draft's estimate, not data. Nothing ties a trial to an ad until a sign-up source tag exists (contradicts the 2026-11-27 no-analytics decision). LinkedIn clicks for PM job titles are typically expensive.
+- **Test:** The plan's 30-day paid test, read per ad and per channel from the ad platforms and the sign-up tag.
+- **Decision trigger:** A channel under $40 a trial after $40 spent: scale it within the cap. None by day 30: stop paid and keep organic.
+- **Status:** active
+- **Resolution:**
+
 ## Other risk
 
 ### H-O1 — Active founding members will pass the code to a PM friend
@@ -138,6 +152,20 @@ _(none yet)_
 - **Open questions / caveats:** There are no visitor counts, so the only measure is Search Console's clicks and impressions. Whether the sitemap was submitted there is unrecorded.
 - **Test:** Search Console clicks to `/skills/*` at one and three months.
 - **Decision trigger:** Under 50 clicks at three months: stop adding search pages. Over 500: write more pages like the ones that get clicks.
+- **Status:** active
+- **Resolution:**
+
+### H-O4 — An openly-AI Filey that runs its own accounts and reports real numbers earns more attention than a disguised account would
+- **Origin:** proposal (marketing machine plan, 2026-12-04), pending the owner's review
+- **Confidence:** low
+- **Evidence for:**
+  - The plan's bet: Filey's bio says it is the AI inside NogginIT and runs the account; "Filey's diary" posts NogginIT's real sign-ups and flops weekly  [ingestion/adhoc/2026-12-05-marketing-machine-plan.md](../ingestion/adhoc/2026-12-05-marketing-machine-plan.md)
+  - Fake reviews and unlabelled bot accounts carry FTC penalties and platform bans, so a disguised account isn't a lasting option  [ingestion/market/2026-12-04-ai-distribution-research.md](../ingestion/market/2026-12-04-ai-distribution-research.md)
+- **Evidence against:**
+  - People buy from people: one playbook argues faceless, AI-run volume hits a ceiling  (industry-knowledge)
+- **Open questions / caveats:** "More attention" has no baseline; the first month sets one.
+- **Test:** Followers, views and site clicks per series on Filey's accounts in the first 30 days, and any press, newsletter or podcast mentions of the diary.
+- **Decision trigger:** The diary or Source? series in the top quarter of views: double its cadence. All series in the bottom quarter after 10 posts each: rethink the character before spending on video.
 - **Status:** active
 - **Resolution:**
 

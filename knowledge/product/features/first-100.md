@@ -4,7 +4,7 @@
 - Owner: Laurent Courtines
 - Status: measuring
 - Priority: 1 of 2 current priorities ([strategy](../../strategy.md))
-- Last updated: 2026-12-01
+- Last updated: 2026-12-05
 
 ## Problem
 NogginIT launched on 2026-11-27 with no customers. The plan's next step is for the owner to share the link and the founding code with their first 100 people, then read weekly numbers and feedback. ([build plan](../../../source/adhoc/2026-11-28-nogginit-build-plan.md), phase 10.5)
@@ -47,6 +47,7 @@ Full list in [hypotheses/first-100.md](../../../hypotheses/first-100.md). In sho
 - Stakeholders affected: [laurent-courtines](../../../stakeholders/laurent-courtines.md)
 
 ## Open questions
+- The marketing machine plan (AI-run, Filey as an openly-AI marketer, $600 paid test) waits for the owner's review and seven decisions. [ingestion](../../../ingestion/adhoc/2026-12-05-marketing-machine-plan.md) · [pending decision](../../../decisions/2026-12-04-marketing-machine.md)
 - Which of the growth draft's proposals does the owner accept? The draft's first ask, "first-100 outreach or referral program?", is unanswered.
 - What counts as "active": a save in the last 7 days (build plan) or something in **and** something out (growth draft)? See [strategy § Tensions](../../strategy.md#tensions).
 

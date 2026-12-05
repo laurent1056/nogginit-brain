@@ -4,7 +4,7 @@
 
 ## Active
 <!-- Auto-maintained list of files in hypotheses/ with status `active`. -->
-- [first-100](./first-100.md) — growth-draft proposals the owner hasn't accepted, plus three (H-V2, H-U3, H-O3) on the emails and skill pages that went live 2026-12-01
+- [first-100](./first-100.md) — growth-draft proposals the owner hasn't accepted, plus three (H-V2, H-U3, H-O3) on the emails and skill pages that went live 2026-12-01, and two (H-O4, H-B3) from the marketing machine plan under the owner's review
 - [go-live-check](./go-live-check.md)
 - [consumer-voice-rewrite](./consumer-voice-rewrite.md)
 
