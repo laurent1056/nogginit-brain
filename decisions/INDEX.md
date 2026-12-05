@@ -8,6 +8,8 @@
 
 ## Recently decided
 <!-- Last 30 days. Each links to the file. -->
+- 2026-12-05 — [No paid ads until the free posts bring 20 trials within 30 days; at most $150 a month](./2026-12-05-no-paid-until-proof.md)
+- 2026-12-05 — [Record which of our own links brought each sign-up, with no visitor tracking](./2026-12-05-signup-source-tag.md)
 - 2026-12-01 — [Session learnings, hypotheses and decisions go to this brain, not the app repo](./2026-12-01-learnings-live-in-the-brain.md)
 - 2026-12-01 — [No weekly First-100 report; numbers when the owner asks](./2026-12-01-no-weekly-report.md)
 - 2026-12-01 — [Bring the first users in with launch posts, skill pages and a Product Hunt kit](./2026-12-01-first-users-channels.md)

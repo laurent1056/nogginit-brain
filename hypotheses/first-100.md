@@ -121,8 +121,8 @@ _(none yet)_
   - AI avatar ads cost about $1 to $12 each against $300 to $500 for a human creator's video  [ingestion/market/2026-12-04-ai-distribution-research.md](../ingestion/market/2026-12-04-ai-distribution-research.md)
 - **Evidence against:**
   - _(none yet)_
-- **Open questions / caveats:** The $40 ceiling is the growth draft's estimate, not data. Nothing ties a trial to an ad until a sign-up source tag exists (contradicts the 2026-11-27 no-analytics decision). LinkedIn clicks for PM job titles are typically expensive.
-- **Test:** The plan's 30-day paid test, read per ad and per channel from the ad platforms and the sign-up tag.
+- **Open questions / caveats:** On hold: no ad money until the free posts bring 20 trials within 30 days ([decision](../decisions/2026-12-05-no-paid-until-proof.md)). The $40 ceiling is the growth draft's estimate, not data. Trials will be tied to ads through the sign-up source tag ([decision](../decisions/2026-12-05-signup-source-tag.md)). LinkedIn clicks for PM job titles are typically expensive.
+- **Test:** After the proof, a paid test at an amount the owner approves, read per ad and per channel from the ad platforms and the sign-up tag.
 - **Decision trigger:** A channel under $40 a trial after $40 spent: scale it within the cap. None by day 30: stop paid and keep organic.
 - **Status:** active
 - **Resolution:**

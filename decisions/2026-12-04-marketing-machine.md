@@ -7,7 +7,7 @@ pending
 2026-12-04
 
 ## Context
-The owner asked for an audacious, fully AI-run marketing plan across platforms, with as little of their own time as possible. Claude drafted it as a living doc (https://claude.ai/artifact/Hz5ssKvz6VwgS9AtdNKnYX), filed here for the owner's review on 2026-12-05. Nothing has been spent or posted.
+The owner asked for an audacious, fully AI-run marketing plan across platforms, with as little of their own time as possible. Claude drafted it as a living doc (https://claude.ai/artifact/Hz5ssKvz6VwgS9AtdNKnYX), filed here for the owner's review on 2026-12-05. Nothing has been spent or posted. Three of its questions were answered on 2026-12-05: [no ads until the free posts bring 20 trials, at most $150 a month](./2026-12-05-no-paid-until-proof.md), and [a sign-up source tag](./2026-12-05-signup-source-tag.md).
 
 ## Options considered
 1. The machine as drafted: six Claude agents, Filey's own labelled accounts on 8 platforms, about 70 pieces a week, a $600 ad test month, free tools and referral loops (recommended in the doc).
@@ -42,7 +42,7 @@ After the 30-day test, no channel brings a trial for under $40, or a platform re
 - **Blocker impact:** every part of the plan that posts or spends waits on it.
 - **Deadline:** the plan's calendar starts 2026-12-07.
 - **Owner:** Laurent Courtines.
-- **Missing evidence:** the owner's review of [the filed plan](../source/adhoc/2026-12-05-marketing-machine-plan.md) and their answers to its decisions table (budget, posting without per-post approval, sign-up source tag, first free tool, LinkedIn voice, Product Hunt date).
+- **Missing evidence:** the owner's review of [the filed plan](../source/adhoc/2026-12-05-marketing-machine-plan.md) and their answers to the five open decisions (posting without per-post approval, first free tool, shareable cards and referral, LinkedIn voice, Product Hunt date).
 
 ## Linked
 - Hypotheses: [../hypotheses/first-100.md](../hypotheses/first-100.md)

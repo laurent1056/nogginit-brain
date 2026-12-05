@@ -13,6 +13,7 @@
 - **Assumption:** Prices are approximate and come from search results, not vendor pages: tools about $250 to $450 a month, the first month about $900 to $1,100 with ads.
 - **Assumption:** The $40-a-trial ceiling comes from Claude's growth draft (about $31 founding Solo, $40 Solo, $144 Team), not from data.
 - **Observation:** Owner's own time in the plan: about 90 minutes once (accounts, ad cards and caps, two API keys), then a budget card. Platforms require a person for sign-up and payment.
+- **Observation (updated 2026-12-05):** three were answered the same day: no ads until the free posts bring 20 trials, at most $150 a month, and a sign-up source tag ([ingestion](./2026-12-05-coordinator-chat.md)). The doc was updated to match.
 - **Observation:** Seven decisions wait on the owner: first-month budget, posting without per-post approval, a sign-up source tag, the first free tool (Roast my PRD), shareable cards and referral, LinkedIn voice, NogginIT's own Product Hunt date (mid-January).
 
 ## Contradictions (preserved, not resolved)

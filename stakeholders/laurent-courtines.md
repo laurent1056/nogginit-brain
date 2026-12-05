@@ -28,12 +28,13 @@ Async, in the coordinator chat. Answers as cards with options and a recommended 
 ## Open asks
 <!-- Things I owe them, things they owe me -->
 - Owed by Laurent: which to start first from the growth draft, outreach to the first 100 or a referral program. (chat, no artifact)
-- Owed by Laurent: review the marketing machine plan and answer its seven decisions (budget, posting without approval, sign-up source tag, first free tool, referral, LinkedIn voice, Product Hunt date). [ingestion/adhoc/2026-12-05-marketing-machine-plan.md](../ingestion/adhoc/2026-12-05-marketing-machine-plan.md)
+- Owed by Laurent: finish reviewing the marketing machine plan and answer its five open decisions (posting without approval, first free tool, referral, LinkedIn voice, Product Hunt date). Budget and the source tag were answered on 2026-12-05. [ingestion/adhoc/2026-12-05-marketing-machine-plan.md](../ingestion/adhoc/2026-12-05-marketing-machine-plan.md)
 - Owed by Laurent: switch on Stripe's trial-ending, failed-payment and expiring-card emails (live), move Resend to Pro, then post the launch kit. [ingestion/adhoc/2026-12-01-coordinator-chat.md](../ingestion/adhoc/2026-12-01-coordinator-chat.md)
 - Owed by Laurent: owner steps 6, 7, 9, 11 and 14 and the go-live click-through. See [go-live-check](../knowledge/product/features/go-live-check.md).
 
 ## Touchpoint log
 <!-- Paths are relative to THIS file's location (stakeholders/<slug>.md). -->
+- 2026-12-05 — no paid ads until the free posts prove themselves (20 trials in 30 days); tools up to $150 a month; yes to a sign-up source tag. [ingestion/adhoc/2026-12-05-coordinator-chat.md](../ingestion/adhoc/2026-12-05-coordinator-chat.md)
 - 2026-12-05 — asked for an AI-run marketing plan (2026-12-04) with bot accounts and auto-made videos; got a plan without fake accounts, and asked to file it for review. [ingestion/adhoc/2026-12-05-marketing-machine-plan.md](../ingestion/adhoc/2026-12-05-marketing-machine-plan.md)
 - 2026-12-01 — coordinator chat: approved six sign-up and trial emails in their name, skill pages, launch posts and a Product Hunt kit; no weekly report; all of it live. [ingestion/adhoc/2026-12-01-coordinator-chat.md](../ingestion/adhoc/2026-12-01-coordinator-chat.md)
 

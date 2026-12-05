@@ -10,7 +10,7 @@ Brains active this week (a save in the last 7 days). See [strategy](../strategy.
 - Current: 4 sign-ins as of 2026-12-01, none created after 2026-11-28; the link hasn't been shared yet. [source/adhoc/2026-12-01-coordinator-chat.md](../../source/adhoc/2026-12-01-coordinator-chat.md)
 - Launch day: 4 sign-ins as of 2026-11-27. Inference: all four are the owner and go-live test accounts. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
 - Definition: sign-ups per week (S48).
-- Source: production database (`auth.users`); no visitor analytics by decision. [decision](../../decisions/2026-11-27-no-visitor-analytics.md)
+- Source: production database (`auth.users`); no visitor analytics by decision. A source tag on our own links, saved at sign-up, was decided on 2026-12-05 and isn't built yet ([decision](../../decisions/2026-12-05-signup-source-tag.md)). The proof that unlocks ads: 20 trials from free posts within 30 days ([decision](../../decisions/2026-12-05-no-paid-until-proof.md)). [decision](../../decisions/2026-11-27-no-visitor-analytics.md)
 
 ### Activation
 - Current: 4 brains, 0 AI tools connected, 0 tool connections, 0 files added, as of 2026-11-27. [source/adhoc/2026-11-28-growth-strategy-draft.md](../../source/adhoc/2026-11-28-growth-strategy-draft.md)
