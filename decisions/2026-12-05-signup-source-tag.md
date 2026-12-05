@@ -32,7 +32,7 @@ Real users object to the tag, or the tags turn out not to tell channels apart (f
 
 ## Remaining ambiguities
 - Not built yet. It's a small change to sign-up, one database column and a Privacy line, and goes through the app's normal review and merge before posting starts.
-- `knowledge/strategy.md` still lists "no visitor analytics" without this exception; changing strategy needs the owner.
+- `knowledge/strategy.md` names this exception under its non-goals (owner's OK, 2026-12-05).
 
 ## Linked
 - Hypotheses: [../hypotheses/first-100.md](../hypotheses/first-100.md)

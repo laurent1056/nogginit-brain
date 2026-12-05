@@ -13,7 +13,7 @@
 - **Observation:** Five of the plan's decisions stay open: posting without per-post approval, the first free tool, shareable cards and referral, LinkedIn voice, NogginIT's Product Hunt date.
 
 ## Contradictions (preserved, not resolved)
-- `knowledge/strategy.md` lists "No visitor analytics" as a non-goal with no exception. The source tag doesn't track visitors, but strategy doesn't mention it yet; changing strategy needs the owner.
+- `knowledge/strategy.md` listed "No visitor analytics" as a non-goal with no exception. Resolved the same day: the owner approved adding the source-tag exception to strategy ("Make the suggested change").
 
 ## Routed to
 - [decisions/2026-12-05-no-paid-until-proof.md](../../decisions/2026-12-05-no-paid-until-proof.md)

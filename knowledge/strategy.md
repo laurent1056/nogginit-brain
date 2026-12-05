@@ -17,7 +17,7 @@
 - **Until after the first 100 users:** the consumer front-end rewrite, an EU region, pushing to the user's GitHub from the product. [source/adhoc/2026-11-28-nogginit-goal.md](../source/adhoc/2026-11-28-nogginit-goal.md)
 - **Engineering:** no Clerk; no deploy scripts, shell helpers or generators; no feature flags, config systems, plugin layers, retry frameworks, caches or job queues beyond Vercel Cron and `after()`. [source/adhoc/2026-11-28-nogginit-goal.md](../source/adhoc/2026-11-28-nogginit-goal.md)
 - **Brand:** no new brand work. [source/adhoc/2026-11-28-nogginit-goal.md](../source/adhoc/2026-11-28-nogginit-goal.md)
-- **No visitor analytics, uptime or error service for now** (owner: "Not now"). [decision](../decisions/2026-11-27-no-visitor-analytics.md)
+- **No visitor analytics, uptime or error service for now** (owner: "Not now"), except a source tag on our own links, saved at sign-up, with no visitor tracking or cookies (owner, 2026-12-05). [decision](../decisions/2026-11-27-no-visitor-analytics.md) · [exception](../decisions/2026-12-05-signup-source-tag.md)
 - **Slack stays hidden.** [decision](../decisions/2026-11-26-launch-shape.md)
 - **Features wait for the owner's pick;** fixes go ahead. [decision](../decisions/2026-11-26-launch-shape.md)
 
