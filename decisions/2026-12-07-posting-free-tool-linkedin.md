@@ -19,6 +19,8 @@ Three of the marketing machine plan's open decisions decide what gets built firs
 - Roast my PRD is built first: paste a spec, Filey tags each claim as documented, verbal, hunch or industry belief; no sign-up; launched on Product Hunt.
 - LinkedIn: Filey runs a NogginIT company page, and drafts posts for the owner's personal profile that the owner posts by hand.
 
+**Refined the same day (owner, on the voice skill):** the AI label lives on the account (bio and X's Automated label), not in every post; Filey may rib itself and Laurent; realistic AI video is labelled, cartoon Filey isn't. Rules in [../.claude/skills/filey-voice/SKILL.md](../.claude/skills/filey-voice/SKILL.md)  (stakeholder-verbal, Laurent Courtines, 2026-12-07)
+
 ## Why
 The owner wants the machine hands-off. Roast my PRD shows NogginIT's core idea (where each claim came from) in one paste and feeds a video series. The owner chose to add their own profile on LinkedIn, where personal posts usually reach further than a new company page.
 
