@@ -20,7 +20,7 @@ The NogginIT repo's `docs/BUILD-PLAN.md` Sessions table: one row per build, revi
 ## Communication
 <!-- Slack, email, async docs. Where conversations actually happen. -->
 - The coordinator chat. The owner answers there as cards with options and a recommendation. [source/adhoc/2026-11-28-nogginit-coordinator-notes.md](../../source/adhoc/2026-11-28-nogginit-coordinator-notes.md)
-- **Resend:** product email (Friday digest, forward-to-add, and since 2026-12-01 six sign-up and trial emails from "Laurent at NogginIT", sent by the app's cron; see [decision](../../decisions/2026-12-01-onboarding-emails.md)). Stripe sends the billing emails (trial ending, failed payment, expiring card) once switched on in its dashboard. `hello@getnogginit.com` forwards to the owner's inbox.
+- **Resend:** product email (Friday digest, forward-to-add, and since 2026-12-01 six sign-up and trial emails from "Laurent at NogginIT", sent by the app's cron; see [decision](../../decisions/2026-12-01-onboarding-emails.md)). Stripe sends the billing emails (trial ending, failed payment, expiring card, receipts); the owner switched them on in live mode on 2026-12-07. `hello@getnogginit.com` forwards to the owner's inbox.
 - The contact form on the site lands in the same inbox.
 
 ## Documentation

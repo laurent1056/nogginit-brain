@@ -18,6 +18,7 @@ Start here. Every task begins by routing through this file.
 | Ingestion | [ingestion/](./ingestion/) | Customer interviews, meeting notes, market intel, ad-hoc dumps — synthesized records |
 | Source | [source/](./source/) | Verbatim audit anchors for every ingested artifact — never edited |
 | Maintenance | [maintenance/](./maintenance/) | Weekly/periodic system reviews |
+| Skills | [.claude/skills/](./.claude/skills/) | Filey's public voice ([filey-voice](./.claude/skills/filey-voice/SKILL.md)): before drafting or checking any Filey post |
 
 ## Workflows
 

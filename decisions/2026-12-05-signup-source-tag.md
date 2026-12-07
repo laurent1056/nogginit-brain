@@ -31,7 +31,9 @@ Without it, the proof that unlocks ads (20 trials from free posts in 30 days) ca
 Real users object to the tag, or the tags turn out not to tell channels apart (for example, most sign-ups arrive untagged through word of mouth).
 
 ## Remaining ambiguities
-- Not built yet. It's a small change to sign-up, one database column and a Privacy line, and goes through the app's normal review and merge before posting starts.
+- Live since 2026-12-07 (app PR #36; the `signup_sources` table on production). The owner checked it on the preview first: an email sign-up and a Google sign-up each saved their tag, and a failed sign-in kept it  (stakeholder-verbal, Laurent Courtines, 2026-12-07)
+- Count a tagged trial only once the person confirmed their email or started a plan; Supabase creates the account when the sign-in link is requested, so raw tag rows overcount  (chat, no artifact)
+- The launch kit's six posts carry their own tags: `linkedin-launch`, `personal-note`, `reddit-pm`, `indiehackers`, `slack-pm`, `producthunt`  (chat, no artifact)
 - `knowledge/strategy.md` names this exception under its non-goals (owner's OK, 2026-12-05).
 
 ## Linked
