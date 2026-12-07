@@ -3,8 +3,8 @@
 > The north star. Loaded at the start of any prioritization, planning, or review task. Updated only deliberately — drift is surfaced, not silently absorbed.
 
 ## North-star metric
-- **Decision** — brains active this week: a brain with a save in the last 7 days, reported weekly by the coordinator in the NogginIT repo's `docs/work/S48.md` with sign-ups, trials, paying and cancelled. [source/adhoc/2026-11-28-nogginit-build-plan.md](../source/adhoc/2026-11-28-nogginit-build-plan.md) (§10.5)
-- **Current value** — TODO: no weekly report yet. Values live in [metrics](./product/metrics.md).
+- **Decision** — brains active this week: a brain with a save in the last 7 days, read from the production database when the owner asks (the weekly report was dropped on 2026-12-01, [decision](../decisions/2026-12-01-no-weekly-report.md)). [source/adhoc/2026-11-28-nogginit-build-plan.md](../source/adhoc/2026-11-28-nogginit-build-plan.md) (§10.5)
+- **Current value** — 1 brain with a save in the last 7 days, the owner's own, as of 2026-12-07. Values live in [metrics](./product/metrics.md).
 - **Proposal, not accepted** — Claude's growth draft suggests "weekly active brains": something new went in **and** something useful came back out. [source/adhoc/2026-11-28-growth-strategy-draft.md](../source/adhoc/2026-11-28-growth-strategy-draft.md). The two definitions differ; see Tensions (e).
 
 ## 1–2 quarter priorities

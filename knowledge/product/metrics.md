@@ -34,5 +34,6 @@ Brains active this week (a save in the last 7 days). See [strategy](../strategy.
 
 ## Recent movements
 <!-- Brief notes when a metric shifts materially. Links to relevant decisions or hypotheses. -->
+- 2026-12-07 — still 4 sign-ins, none new since launch; 0 sign-up or trial emails sent (none due); 1 brain saved in the last 7 days; AI cost $0.03 in total. The link hasn't been shared yet. (chat, no artifact)
 - 2026-12-01 — no new sign-ups in the four days after launch; AI cost $0.02 in total. Sign-up and trial emails and 67 skill pages went live. [source/adhoc/2026-12-01-coordinator-chat.md](../../source/adhoc/2026-12-01-coordinator-chat.md)
 - 2026-11-27 — launched; launch-day counts above are the baseline. [decision](../../decisions/2026-11-26-launch-shape.md)
