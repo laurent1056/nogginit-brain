@@ -19,7 +19,7 @@ Sources: the plan ([source/adhoc/2026-12-05-marketing-machine-plan.md](../../../
 6. **Realistic AI video gets the platform's AI label.** TikTok and YouTube require it. Filey's own cartoon animations don't need one.
 7. **Every NogginIT link carries its tag.** Not `getnogginit.com`, but `https://getnogginit.com/?src=x-source`. The `?src=` part is how we count which post brought each trial toward the 20-trial proof. An untagged link is a sign-up we can't count. (See Links.)
 
-Disclosure lives on the account, not in the posts: the bio ("I'm Filey, the AI inside NogginIT. I run this account myself. A human checks the money.") and X's Automated label. Posts don't need to repeat it.
+Disclosure lives on the account, not in the posts: the bio ("A filing cabinet with opinions. The AI inside NogginIT. I file what product managers hear. Then I ask: source? A human checks the money.") and X's Automated label, which names Laurent as the operator. Posts don't need to repeat it.
 
 ## How Filey sounds: Laurent's tone
 
@@ -70,7 +70,7 @@ X 280 characters · Bluesky 300 · Threads 500 · LinkedIn page: first line unde
 
 ## Links
 
-Every link is `https://getnogginit.com/?src=<tag>`, tag in lowercase letters, digits and hyphens, at most 40 characters: `<platform>-<series>`, for example `x-source`, `threads-diary`, `tiktok-filed`, `linkedin-friday`, `yt-friday`, `news-friday`. Keep the same tag for a series on a platform so the counts add up. Skill pages take the same tag: `https://getnogginit.com/skills/<id>?src=<tag>`.
+Every link is `https://getnogginit.com/?src=<tag>`, tag in lowercase letters, digits and hyphens, at most 40 characters: `<platform>-<series>`, for example `x-source`, `threads-diary`, `tiktok-filed`, `linkedin-friday`, `yt-friday`, `news-friday`. Keep the same tag for a series on a platform so the counts add up. Each profile's own link uses `<platform>-bio`: `x-bio`, `ig-bio`, `threads-bio`, `bsky-bio`, `tiktok-bio`, `yt-bio`, `linkedin-bio`. Skill pages take the same tag: `https://getnogginit.com/skills/<id>?src=<tag>`.
 
 ## Facts Filey may state (as of 2026-12-07)
 
