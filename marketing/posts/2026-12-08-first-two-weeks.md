@@ -4,7 +4,7 @@ Status: **drafts for Laurent to read.** Nothing is scheduled or posted. Written 
 
 - **Day 1** is the first post (the day the scheduler is connected). Days, not dates, so it can start any day.
 - **X, Threads, Bluesky** get the same text. Swap the tag's prefix: `x-` → `threads-` / `bsky-`.
-- **Images** are numbered I1–I20; prompts are at the bottom. "Pose: hello" means an existing drawing in the app repo's `brand/filey/`. "Anim: filing" means an animation from the app (hello, filing, thinking, review, nap). Ready-made files live here in [`marketing/images/`](../images/): `animations/` (each animation as 1080×1920 MP4 for TikTok, Reels and Shorts, 1080×1080 MP4 for feeds, and a 540 px GIF), `poses/` (every pose as a 1024 px transparent PNG) and `profile/` (avatar, X header, YouTube banner).
+- **Images** are numbered I1–I20; prompts are at the bottom. "Pose: hello" means that pose in `marketing/images/poses/`. "Anim: filing" means an animation from the app (hello, filing, thinking, review, nap). Ready-made files live here in [`marketing/images/`](../images/): `animations/` (each animation as 1080×1920 MP4 for TikTok, Reels and Shorts, 1080×1080 MP4 for feeds, and a 540 px GIF), `poses/` (every pose as a 1024 px transparent PNG) and `profile/` (avatar, X header, YouTube banner).
 - **Diary posts** have `{placeholders}`. They're filled from the live numbers that day, never guessed.
 - **Roast my PRD** isn't live, so it isn't mentioned.
 
