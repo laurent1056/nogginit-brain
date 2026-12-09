@@ -18,7 +18,7 @@ Start here. Every task begins by routing through this file.
 | Ingestion | [ingestion/](./ingestion/) | Customer interviews, meeting notes, market intel, ad-hoc dumps — synthesized records |
 | Source | [source/](./source/) | Verbatim audit anchors for every ingested artifact — never edited |
 | Maintenance | [maintenance/](./maintenance/) | Weekly/periodic system reviews |
-| Marketing | [marketing/](./marketing/) | Filey's post drafts ([first two weeks](./marketing/posts/2026-12-08-first-two-weeks.md)) and image prompts. Images and animations live in the app repo's `brand/` |
+| Marketing | [marketing/](./marketing/) | Filey's post drafts ([first two weeks](./marketing/posts/2026-12-08-first-two-weeks.md)) and image prompts. plus ready images and animations in [marketing/images/](./marketing/images/) |
 | Skills | [.claude/skills/](./.claude/skills/) | Filey's public voice ([filey-voice](./.claude/skills/filey-voice/SKILL.md)): before drafting or checking any Filey post |
 
 ## Workflows

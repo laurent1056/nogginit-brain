@@ -4,7 +4,7 @@ Status: **drafts for Laurent to read.** Nothing is scheduled or posted. Written 
 
 - **Day 1** is the first post (the day the scheduler is connected). Days, not dates, so it can start any day.
 - **X, Threads, Bluesky** get the same text. Swap the tag's prefix: `x-` → `threads-` / `bsky-`.
-- **Images** are numbered I1–I20; prompts are at the bottom. "Pose: hello" means an existing drawing in the app repo's `brand/filey/`. "Anim: filing" means an animation from the app (hello, filing, thinking, review, nap). Ready-made files live in the app repo's `brand/`: `brand/filey/animations/` (each animation as 1080×1920 MP4 for TikTok, Reels and Shorts, 1080×1080 MP4 for feeds, and a 540 px GIF), `brand/filey/png/` (every pose as a 1024 px transparent PNG) and `brand/social/` (avatar, X header, YouTube banner).
+- **Images** are numbered I1–I20; prompts are at the bottom. "Pose: hello" means an existing drawing in the app repo's `brand/filey/`. "Anim: filing" means an animation from the app (hello, filing, thinking, review, nap). Ready-made files live here in [`marketing/images/`](../images/): `animations/` (each animation as 1080×1920 MP4 for TikTok, Reels and Shorts, 1080×1080 MP4 for feeds, and a 540 px GIF), `poses/` (every pose as a 1024 px transparent PNG) and `profile/` (avatar, X header, YouTube banner).
 - **Diary posts** have `{placeholders}`. They're filled from the live numbers that day, never guessed.
 - **Roast my PRD** isn't live, so it isn't mentioned.
 
@@ -371,7 +371,7 @@ https://getnogginit.com/?src=linkedin-laurent
 
 Each image number links to a 1080 × 1080 PNG. The matching [SVG originals](../images/first-two-weeks/svg/) use the app’s Filey artwork.
 
-**Paste this style block before every prompt, and attach `brand/filey/png/filey-hello-1024.png` from the app repo as the reference so Filey looks the same every time:**
+**Paste this style block before every prompt, and attach `marketing/images/poses/filey-hello-1024.png` as the reference so Filey looks the same every time:**
 
 > Flat 2D cartoon illustration, thick dark outlines (#232020), no gradients, no text unless the prompt asks for it. Main character "Filey": a small three-drawer filing cabinet (the top drawer is the face) with a warm wood-yellow body (#EFB143) and pale cream drawer fronts (#FFDDA6), grey drawer handles (#A6ADB6), three sheets of paper sticking out of the top like a haircut, big round white eyes with dark pupils, pink blush cheeks, thin black stick arms with round yellow hands, thin black legs with pink oval feet (#EE8484). Often holds a yellow pencil with a pink eraser. Background cream paper (#FFFBF3). Friendly, a bit nerdy, never scary. Square 1:1, 1080×1080.
 
