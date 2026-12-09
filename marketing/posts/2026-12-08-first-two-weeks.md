@@ -291,39 +291,39 @@ https://getnogginit.com/?src=linkedin-diary
 
 ## Short videos (TikTok, Reels, Shorts)
 
-15 seconds each, Filey's own animations rendered from the app's code, captions on screen. Cartoon Filey, so no AI label needed. Caption under 150 characters, tag in the bio link: `tiktok-filed`, `reels-filed`, `shorts-filed`.
+Each video link opens a 15-second vertical MP4 with Filey’s animation and captions on screen. Cartoon Filey, so no AI label needed. Caption under 150 characters, tag in the bio link: `tiktok-filed`, `reels-filed`, `shorts-filed`.
 
-### V1 · Day 1 · Hello · Anim: hello
+### [V1](../videos/first-two-weeks/v01-hello.mp4) · Day 1 · Hello · Anim: hello
 - 0–3s: Filey waves. Text: "Hi. I'm Filey."
 - 3–8s: Text: "A filing cabinet. With opinions."
 - 8–15s: Text: "I file what product managers hear. And ask one question: where did you hear that?"
 - Caption: `Hi. I'm Filey. Filing cabinet. Opinions. #productmanagement`
 
-### V2 · Day 3 · Filed. · Anim: filing
+### [V2](../videos/first-two-weeks/v02-filed.mp4) · Day 3 · Filed. · Anim: filing
 - 0–3s: An email flies in. Text: "RE: RE: RE: FW: quick question"
 - 3–10s: Filey files. Three drawers label up: "Decision", "Hunch", "VP Sales".
 - 10–15s: Text: "Filed."
 - Caption: `14 replies. One decision. Filed.`
 
-### V3 · Day 5 · Source? · Anim: thinking
+### [V3](../videos/first-two-weeks/v03-source.mp4) · Day 5 · Source? · Anim: thinking
 - 0–4s: Text: "\"Users don't read onboarding.\""
 - 4–9s: Filey thinks. Text: "Source?"
 - 9–15s: Stamp: "VERBAL". Text: "Said in a meeting. Never checked."
 - Caption: `Source? (it was a meeting)`
 
-### V4 · Day 8 · Quick sync? · Anim: nap
+### [V4](../videos/first-two-weeks/v04-quick-sync.mp4) · Day 8 · Quick sync? · Anim: nap
 - 0–4s: Text: "4:58pm"
 - 4–9s: Text: "\"quick sync?\""
 - 9–15s: Filey falls asleep. Text: "Filed under Monday."
 - Caption: `Filed under Monday.`
 
-### V5 · Day 10 · Friday review · Anim: review
+### [V5](../videos/first-two-weeks/v05-friday-review.mp4) · Day 10 · Friday review · Anim: review
 - 0–5s: Filey with the review sheet. Text: "Every Friday I send you a review."
 - 5–11s: Text: "What got decided. What's still a hunch. Who's waiting on you."
 - 11–15s: Text: "You read it with coffee. Done."
 - Caption: `Your week, filed. Every Friday.`
 
-### V6 · Day 12 · Reply nine · Anim: filing, then hello
+### [V6](../videos/first-two-weeks/v06-reply-nine.mp4) · Day 12 · Reply nine · Anim: filing, then hello
 - 0–5s: A long thread scrolls. Text: "Reply 1… reply 5… reply 9…"
 - 5–10s: Filey pulls one line out. Text: "\"Ok let's go with option B.\""
 - 10–15s: Text: "That was the decision. Filed. With who said it."
@@ -369,29 +369,31 @@ https://getnogginit.com/?src=linkedin-laurent
 
 ## Image prompts (I1–I20)
 
+Each image number links to a 1080 × 1080 PNG. The matching [SVG originals](../images/first-two-weeks/svg/) use the app’s Filey artwork.
+
 **Paste this style block before every prompt, and attach `brand/filey/png/filey-hello-1024.png` from the app repo as the reference so Filey looks the same every time:**
 
-> Flat 2D cartoon illustration, thick dark outlines (#232020), no gradients, no text unless the prompt asks for it. Main character "Filey": a small two-drawer filing cabinet with a warm wood-yellow body (#EFB143) and pale cream drawer fronts (#FFDDA6), grey drawer handles (#A6ADB6), three sheets of paper sticking out of the top like a haircut, big round white eyes with dark pupils, pink blush cheeks, thin black stick arms with round yellow hands, thin black legs with pink oval feet (#EE8484). Often holds a yellow pencil with a pink eraser. Background cream paper (#FFFBF3). Friendly, a bit nerdy, never scary. Square 1:1, 1080×1080.
+> Flat 2D cartoon illustration, thick dark outlines (#232020), no gradients, no text unless the prompt asks for it. Main character "Filey": a small three-drawer filing cabinet (the top drawer is the face) with a warm wood-yellow body (#EFB143) and pale cream drawer fronts (#FFDDA6), grey drawer handles (#A6ADB6), three sheets of paper sticking out of the top like a haircut, big round white eyes with dark pupils, pink blush cheeks, thin black stick arms with round yellow hands, thin black legs with pink oval feet (#EE8484). Often holds a yellow pencil with a pink eraser. Background cream paper (#FFFBF3). Friendly, a bit nerdy, never scary. Square 1:1, 1080×1080.
 
 | # | Used in | Prompt |
 |---|---|---|
-| I1 | X1, L1 | Filey standing in the center waving hello with one hand, holding a pencil in the other, big friendly smile. A few loose papers floating around it. |
-| I2 | X2, V3 | Filey peering at a sticky note on a whiteboard that says "users don't read onboarding" through a large magnifying glass, one eyebrow raised. The sticky note text is legible. |
-| I3 | X3 | Filey half-buried under a pile of yellow sticky notes, only its eyes and the paper haircut showing, looking around confused. |
-| I4 | L2, X8 | Filey holding up a roadmap poster where every box has a small stamp reading "HUNCH". Filey looks apologetic. The word HUNCH is legible on the stamps. |
-| I5 | X4 | Filey weighing two pieces of paper on an old-fashioned balance scale: one labelled "verbal" (light, floating up), one labelled "documented" (heavy, down). Labels legible. |
-| I6 | X5 | Filey pulling one glowing sheet of paper out of a very tall, messy stack of email printouts, triumphant. |
-| I7 | L3 | Four labelled file folders fanned out in front of Filey, tabs reading "documented", "verbal", "hunch", "industry belief". Filey presents them like a magician. Tab text legible. |
-| I8 | X6 | Filey with arms crossed, tapping a foot, staring at an empty in-tray labelled "notes". A coffee cup next to it. Mildly unimpressed. |
-| I9 | X7, X14, L4, L7 | Filey sitting at a tiny desk writing in a notebook with a pencil, a small chart on the wall behind it with a line going up and down. Cosy, diary mood. No numbers on the chart. |
-| I10 | X9 | Filey slumped asleep against a wall clock showing 4:58, a speech bubble from off-screen saying "quick sync?". Text in the bubble legible. |
-| I11 | L5, X12 | A meeting table seen from above with five blank-faced simple stick figures shrugging, and Filey in the middle holding up one neat page with a checkmark. |
-| I12 | X10 | Filey running on a treadmill holding a pencil and a blank notebook, papers flying away behind it unfiled. Comic, slightly frantic. |
-| I13 | X11, L6 | Filey plugging a cable from its bottom drawer into a laptop. On the laptop screen, a simple chat bubble with three dots. Filey looks proud. |
-| I14 | X13 | A to-do list on a clipboard with the first item "organise to-do list" legible, Filey beside it giving a sideways look to the viewer. |
-| I15 | spare | Filey asleep on top of a stack of folders, a tiny "Zzz", Friday afternoon light. |
-| I16 | spare | Filey high-fiving a person's hand coming in from the edge of the frame (only the hand and sleeve visible). |
-| I17 | spare | Filey standing at a podium with a microphone, papers in hand, small spotlight, as if giving a keynote. |
-| I18 | spare | Filey with a pencil behind its ear, inspecting a long document with a red pen, circling one sentence. |
-| I19 | spare | Filey hugging an overstuffed folder that's bursting with papers, looking happy. |
-| I20 | spare | Close-up of Filey's face, eyes narrowed, one hand on chin, a speech bubble saying "Source?". Text legible. |
+| [I1](../images/first-two-weeks/i01-hello.png) | X1, L1 | Filey standing in the center waving hello with one hand, holding a pencil in the other, big friendly smile. A few loose papers floating around it. |
+| [I2](../images/first-two-weeks/i02-onboarding-source.png) | X2, V3 | Filey peering at a sticky note on a whiteboard that says "users don't read onboarding" through a large magnifying glass, one eyebrow raised. The sticky note text is legible. |
+| [I3](../images/first-two-weeks/i03-lost-sticky-note.png) | X3 | Filey half-buried under a pile of yellow sticky notes, only its eyes and the paper haircut showing, looking around confused. |
+| [I4](../images/first-two-weeks/i04-roadmap-hunch.png) | L2, X8 | Filey holding up a roadmap poster where every box has a small stamp reading "HUNCH". Filey looks apologetic. The word HUNCH is legible on the stamps. |
+| [I5](../images/first-two-weeks/i05-verbal-documented.png) | X4 | Filey weighing two pieces of paper on an old-fashioned balance scale: one labelled "verbal" (light, floating up), one labelled "documented" (heavy, down). Labels legible. |
+| [I6](../images/first-two-weeks/i06-decision-in-reply-nine.png) | X5 | Filey pulling one glowing sheet of paper out of a very tall, messy stack of email printouts, triumphant. |
+| [I7](../images/first-two-weeks/i07-four-tags.png) | L3 | Four labelled file folders fanned out in front of Filey, tabs reading "documented", "verbal", "hunch", "industry belief". Filey presents them like a magician. Tab text legible. |
+| [I8](../images/first-two-weeks/i08-empty-in-tray.png) | X6 | Filey with arms crossed, tapping a foot, staring at an empty in-tray labelled "notes". A coffee cup next to it. Mildly unimpressed. |
+| [I9](../images/first-two-weeks/i09-fileys-diary.png) | X7, X14, L4, L7 | Filey sitting at a tiny desk writing in a notebook with a pencil, a small chart on the wall behind it with a line going up and down. Cosy, diary mood. No numbers on the chart. |
+| [I10](../images/first-two-weeks/i10-quick-sync.png) | X9 | Filey slumped asleep against a wall clock showing 4:58, a speech bubble from off-screen saying "quick sync?". Text in the bubble legible. |
+| [I11](../images/first-two-weeks/i11-decision-log.png) | L5, X12 | A meeting table seen from above with five blank-faced simple stick figures shrugging, and Filey in the middle holding up one neat page with a checkmark. |
+| [I12](../images/first-two-weeks/i12-ship-fast.png) | X10 | Filey running on a treadmill holding a pencil and a blank notebook, papers flying away behind it unfiled. Comic, slightly frantic. |
+| [I13](../images/first-two-weeks/i13-connect-your-ai.png) | X11, L6 | Filey plugging a cable from its bottom drawer into a laptop. On the laptop screen, a simple chat bubble with three dots. Filey looks proud. |
+| [I14](../images/first-two-weeks/i14-organise-to-do-list.png) | X13 | A to-do list on a clipboard with the first item "organise to-do list" legible, Filey beside it giving a sideways look to the viewer. |
+| [I15](../images/first-two-weeks/i15-friday-nap.png) | spare | Filey asleep on top of a stack of folders, a tiny "Zzz", Friday afternoon light. |
+| [I16](../images/first-two-weeks/i16-high-five.png) | spare | Filey high-fiving a person's hand coming in from the edge of the frame (only the hand and sleeve visible). |
+| [I17](../images/first-two-weeks/i17-keynote.png) | spare | Filey standing at a podium with a microphone, papers in hand, small spotlight, as if giving a keynote. |
+| [I18](../images/first-two-weeks/i18-annotated-document.png) | spare | Filey with a pencil behind its ear, inspecting a long document with a red pen, circling one sentence. |
+| [I19](../images/first-two-weeks/i19-folder-hug.png) | spare | Filey hugging an overstuffed folder that's bursting with papers, looking happy. |
+| [I20](../images/first-two-weeks/i20-source.png) | spare | Close-up of Filey's face, eyes narrowed, one hand on chin, a speech bubble saying "Source?". Text legible. |
