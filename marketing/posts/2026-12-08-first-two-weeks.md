@@ -1,6 +1,6 @@
 # Filey's first two weeks: drafts
 
-Status: **drafts for Laurent to read.** Nothing is scheduled or posted. Written with [the voice skill](../../.claude/skills/filey-voice/SKILL.md).
+Status: **approved by Laurent 2026-12-09 and scheduled in Postiz**: day 1 is Monday 2026-12-14, every post at 9:15am ET. X posts go out without their link line (Postiz strips links on X; the X bio link carries the tag). The diary posts X7, L4, X14, L7 sit in Postiz as drafts until their numbers are filled on the day. Written with [the voice skill](../../.claude/skills/filey-voice/SKILL.md).
 
 - **Day 1** is the first post (the day the scheduler is connected). Days, not dates, so it can start any day.
 - **X** gets these. Threads and Bluesky are paused (owner, 2026-12-09: Postiz holds five channels: X, LinkedIn page, Instagram, YouTube, TikTok).

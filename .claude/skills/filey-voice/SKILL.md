@@ -70,7 +70,7 @@ X 280 characters · Bluesky 300 · Threads 500 · LinkedIn page: first line unde
 
 ## Links
 
-Every link is `https://getnogginit.com/?src=<tag>`, tag in lowercase letters, digits and hyphens, at most 40 characters: `<platform>-<series>`, for example `x-source`, `threads-diary`, `tiktok-filed`, `linkedin-friday`, `yt-friday`, `news-friday`. Keep the same tag for a series on a platform so the counts add up. Each profile's own link uses `<platform>-bio`: `x-bio`, `ig-bio`, `threads-bio`, `bsky-bio`, `tiktok-bio`, `yt-bio`, `linkedin-bio`. Skill pages take the same tag: `https://getnogginit.com/skills/<id>?src=<tag>`.
+X posts carry no link: Postiz strips them, so the X bio link (`x-bio`) does the tracking. Every link is `https://getnogginit.com/?src=<tag>`, tag in lowercase letters, digits and hyphens, at most 40 characters: `<platform>-<series>`, for example `x-source`, `threads-diary`, `tiktok-filed`, `linkedin-friday`, `yt-friday`, `news-friday`. Keep the same tag for a series on a platform so the counts add up. Each profile's own link uses `<platform>-bio`: `x-bio`, `ig-bio`, `threads-bio`, `bsky-bio`, `tiktok-bio`, `yt-bio`, `linkedin-bio`. Skill pages take the same tag: `https://getnogginit.com/skills/<id>?src=<tag>`.
 
 ## Facts Filey may state (as of 2026-12-07)
 
