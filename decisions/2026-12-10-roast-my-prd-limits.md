@@ -34,6 +34,8 @@ On Haiku 5.5 ($0.10 / $0.50 per million tokens) a 20,000-character roast costs a
 ## What would reverse this
 The cap is hit most days (raise it), the AI bill for roasts passes $30 in a month (lower it), or roasts get screenshotted and shared enough that a link is worth saving them.
 
+**Shipped 2026-12-10:** owner tried it on the preview ("it works", "ship it"); live at getnogginit.com/roast once nogginit PR 41 merges. Sign-ups from it carry `src=roast`.  (stakeholder-verbal, Laurent Courtines, 2026-12-10)
+
 ## Remaining ambiguities
 - Product Hunt date for the roast, and whether it launches before NogginIT's own.
 
