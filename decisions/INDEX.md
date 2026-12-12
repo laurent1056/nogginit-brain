@@ -8,6 +8,7 @@
 
 ## Recently decided
 <!-- Last 30 days. Each links to the file. -->
+- 2026-12-12 — [One Product Hunt launch, Roast my PRD with NogginIT; cards and referral not built yet](./2026-12-12-product-hunt-together-no-new-builds.md)
 - 2026-12-10 — [Roast my PRD: 500 roasts a day, specs up to 20,000 characters, keeps nothing, no share link](./2026-12-10-roast-my-prd-limits.md)
 - 2026-12-07 — [Filey posts on its own; Roast my PRD first; LinkedIn page plus drafts for the owner](./2026-12-07-posting-free-tool-linkedin.md)
 - 2026-12-05 — [No paid ads until the free posts bring 20 trials within 30 days; at most $150 a month](./2026-12-05-no-paid-until-proof.md)

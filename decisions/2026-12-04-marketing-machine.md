@@ -42,7 +42,7 @@ After the 30-day test, no channel brings a trial for under $40, or a platform re
 - **Blocker impact:** every part of the plan that posts or spends waits on it.
 - **Deadline:** none fixed; posting starts when Filey's accounts are connected, and the 30-day proof window counts from the first post.
 - **Owner:** Laurent Courtines.
-- **Missing evidence:** the owner's review of [the filed plan](../source/adhoc/2026-12-05-marketing-machine-plan.md) and their answers to the two open decisions (shareable cards and referral, NogginIT's own Product Hunt date).
+- **Missing evidence:** the owner's review of [the filed plan](../source/adhoc/2026-12-05-marketing-machine-plan.md) and the Product Hunt date. The two open decisions were answered on 2026-12-12: [nothing new built yet, one Product Hunt launch for the roast with NogginIT](./2026-12-12-product-hunt-together-no-new-builds.md).
 
 ## Linked
 - Hypotheses: [../hypotheses/first-100.md](../hypotheses/first-100.md)
