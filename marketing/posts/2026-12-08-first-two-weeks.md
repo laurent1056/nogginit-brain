@@ -8,6 +8,10 @@ Status: **approved by Laurent 2026-12-09 and scheduled in Postiz**: day 1 is Mon
 - **Diary posts** have `{placeholders}`. They're filled from the live numbers that day, never guessed.
 - **Roast my PRD** isn't live, so it isn't mentioned.
 
+## Published
+
+- **Day 1, 2026-12-14** (all five went out at 9:15am ET, no errors): [X](https://twitter.com/getnogginit/status/2132479652245438804) · [LinkedIn page](https://www.linkedin.com/feed/update/urn:li:share:7538245312864333824) · [Instagram](https://www.instagram.com/reel/Dg7pTOAAlZN/) · [YouTube](https://www.youtube.com/watch?v=EoeffqBCNVA) · [TikTok](https://www.tiktok.com/@getnogginit/video/7719163129648729358) (Postiz returns only the profile link for TikTok; this one is from Laurent)
+
 ## Schedule at a glance
 
 | Day | X | LinkedIn page | Short video |
